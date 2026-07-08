@@ -16,7 +16,7 @@ ToB私有化交付PM的全生命周期工作流插件。把"客户需求→可�
 ## 安装
 
 ```
-/plugin marketplace add git@gitlab.basemind.com:<你的路径>/tob-delivery-workflow-plugin.git
+/plugin marketplace add https://github.com/xiayuenice163/tob-delivery-workflow-plugin.git
 /plugin install tob-delivery-workflow
 ```
 
@@ -38,4 +38,4 @@ ToB私有化交付PM的全生命周期工作流插件。把"客户需求→可�
 
 ## 反馈
 
-用出问题、被客户打回、觉得某条铁律不对——都提issue或找夏月。打回案例是这套工作流最宝贵的迭代燃料。
+用出问题、被客户打回、觉得某条铁律不对——都提GitHub issue。打回案例是这套工作流最宝贵的迭代燃料。
