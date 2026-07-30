@@ -5,7 +5,7 @@
     {
       "name": "tob-delivery-workflow",
       "source": "./plugins/tob-delivery-workflow",
-      "description": "ToB私有化交付需求全生命周期工作流:需求接入理解→方案设计→产品模块映射与缺口增量→交付四件套→需求反哺内场+内场增量×ToB复用评估横切+月度客户沟通;含可售模块骨架、专有记忆初始化与提效度量闭环(v0.2.4)"
+      "description": "ToB私有化交付需求全生命周期工作流:8个业务skill覆盖初始化→需求理解→方案→商务→交付→反哺+内场复用评估+月度沟通;ACTIVE/任务包/按需注入/Finish/pitfalls/Verify作为各skill公共进入退出协议(v0.2.6)"
     }
   ]
 }

@@ -7,6 +7,12 @@ description: ToB交付阶段1:客户需求接入与理解。用户提到新需�
 
 目标:回答"客户为什么要这个",产出经用户确认的需求基线。这里省的功夫,后面阶段加倍还。开工先读工作区的客户档案与open-questions台账(没有工作区→先跑tob-workflow-setup)。
 
+## 进入 / 退出协议（所有业务 Skill 共用）
+
+- **进入**:按 `../../references/session-bookends.md` 读取 ACTIVE/台账/任务包并输出首次面包屑；按 `../../references/stage-inject.md` 只注入阶段1上下文。
+- **退出**:需求基线经用户确认前不进入阶段2；确认或收工时执行 Finish 四项。客户可见稿发出前跑 `../../references/doc-verify.md`。
+- **打回**:按 `../../references/pitfalls-template.md` 做 Break-loop，用户同意后才晋升坑库。
+
 ## 铁律(真实项目踩坑换来的,每条都有代价)
 
 1. **没有客户原话,不写方案。** 反面案例:输入全是自家技术文档,方案从"我们有什么"出发,被判"深度不够、内容空洞"整体重做。先问:纪要在哪?谁提的?原话怎么说?

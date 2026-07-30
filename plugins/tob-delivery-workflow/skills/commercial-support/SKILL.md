@@ -9,6 +9,12 @@ description: ToB交付阶段3:商务支撑。用户提到报价、模块、SKU�
 
 卖的是 **内场 infra 产品模块与平台能力**;人天只是**缺口增量与实施**的计量单位。材料主叙事=模块映射,不是定开报价单。
 
+## 进入 / 退出协议
+
+- **进入**:按 `../../references/session-bookends.md` 读取 ACTIVE/台账/任务包；按 `../../references/stage-inject.md` 只加载已确认需求/方案、模块骨架与会签状态。
+- **退出**:任何对外量级必须先过研发会签；客户材料发出前跑 `../../references/doc-verify.md`，收工执行 Finish 四项。
+- **打回**:按 `../../references/pitfalls-template.md` 做 Break-loop，用户同意后才晋升。
+
 ## 可售模块骨架(必读)
 
 开工先读 [`references/product-modules.md`](references/product-modules.md)。源表:[训推一体项目技术参数-20251217](https://wvixbzgc0u7.feishu.cn/wiki/Q2PtwWSCAi9yiHkqz6BcodgdnYc)。

@@ -7,6 +7,12 @@ description: ToB交付阶段2:方案设计与竞品调研。用户说"写方案"
 
 前提:阶段1基线经用户确认。没有就回阶段1,并说明为什么(方案跑在错误范围上的代价)。
 
+## 进入 / 退出协议
+
+- **进入**:按 `../../references/session-bookends.md` 读取 ACTIVE/台账/任务包；按 `../../references/stage-inject.md` 只加载已确认需求基线、相关方案规范与必要竞品证据。
+- **退出**:方案边界经用户确认后才可流向商务/交付；客户版发出前跑 `../../references/doc-verify.md`，收工执行 Finish 四项。
+- **打回**:按 `../../references/pitfalls-template.md` 做 Break-loop，用户同意后才晋升。
+
 ## 竞品调研要求
 
 - 真调研:每个竞品用web搜索查证能力实际形态/公开文档/定价,不写"竞品也有类似能力"这种一句话;
